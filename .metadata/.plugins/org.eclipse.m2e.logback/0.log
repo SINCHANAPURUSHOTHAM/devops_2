@@ -1,0 +1,6 @@
+2026-05-22 09:31:23,750 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-05-22 09:33:40,426 [Worker-32: Creating project "pgm1"] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:pgm1:0.0.1-SNAPSHOT @ D:\Users\203LAB\eclipse-workspace\program1\pgm1\pom.xml.
+2026-05-22 09:33:40,873 [Worker-32: Creating project "pgm1"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /pgm1/src/main/java
+2026-05-22 09:33:40,875 [Worker-32: Creating project "pgm1"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /pgm1/src/main/resources
+2026-05-22 09:33:40,876 [Worker-32: Creating project "pgm1"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /pgm1/src/test/java
+2026-05-22 09:33:40,877 [Worker-32: Creating project "pgm1"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /pgm1/src/test/resources
